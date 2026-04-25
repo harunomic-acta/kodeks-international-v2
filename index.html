@@ -291,34 +291,36 @@
           <div className="absolute inset-0 hero-radial pointer-events-none"></div>
           <div className="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-b from-transparent to-deep/0 pointer-events-none"></div>
 
-          <div className="relative mx-auto max-w-[1240px] px-5 sm:px-6 pt-12 pb-16 sm:pt-16 sm:pb-20 md:pt-24 md:pb-28">
-            <div className="inline-flex items-center gap-2 sm:gap-2.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[10.5px] sm:text-[11px] font-semibold uppercase tracking-eyebrow text-accent max-w-full">
+          <div className="relative mx-auto max-w-[1240px] px-5 sm:px-6 pt-10 pb-14 sm:pt-16 sm:pb-20 md:pt-24 md:pb-28">
+            <div className="inline-flex items-center gap-2 sm:gap-2.5 rounded-full border border-white/10 bg-white/5 px-2.5 sm:px-3 py-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-eyebrow text-accent">
               <span className="h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_0_3px_rgba(0,102,204,0.25)] shrink-0"></span>
-              <span className="truncate">Nearshore IT &amp; Cybersecurity · Bosnia and Herzegovina</span>
+              <span className="sm:hidden">Nearshore IT &amp; Security · BiH</span>
+              <span className="hidden sm:inline">Nearshore IT &amp; Cybersecurity · Bosnia and Herzegovina</span>
             </div>
 
-            <div className="mt-6 grid grid-cols-12 gap-8 lg:gap-10 items-end">
+            <div className="mt-5 sm:mt-6 grid grid-cols-12 gap-8 lg:gap-10 items-end">
               <div className="col-span-12 lg:col-span-7">
-                <h1 className="font-display text-[32px] sm:text-[44px] md:text-[56px] lg:text-[64px] leading-[1.05] sm:leading-[1.02] font-bold tracking-tighter2 text-white">
+                <h1 className="font-display text-[30px] sm:text-[44px] md:text-[56px] lg:text-[64px] leading-[1.08] sm:leading-[1.02] font-bold tracking-tighter2 text-white">
                   Enterprise IT and security infrastructure,
                   <span className="text-white/55"> under one accountable partner.</span>
                 </h1>
-                <p className="mt-5 sm:mt-6 max-w-[560px] text-[15px] sm:text-[17px] leading-[1.55] text-white/70">
+                <p className="mt-4 sm:mt-6 max-w-[560px] text-[14.5px] sm:text-[17px] leading-[1.6] sm:leading-[1.55] text-white/70">
                   Kodeks builds, secures, and operates the infrastructure of organisations that
                   cannot afford downtime. Twenty years. Five hundred clients.
                 </p>
 
-                <div className="mt-7 sm:mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+                <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3">
                   <a
                     href="#contact"
-                    className="group inline-flex items-center justify-center sm:justify-start gap-2.5 rounded-full bg-accent px-5 py-3 text-[13.5px] sm:text-[14px] font-semibold text-white shadow-[0_1px_0_rgba(255,255,255,0.2)_inset,0_8px_24px_-8px_rgba(0,102,204,0.6)] hover:bg-[#0058b3] transition-all"
+                    className="group inline-flex items-center justify-center sm:justify-start gap-2 sm:gap-2.5 rounded-full bg-accent px-4 sm:px-5 py-2.5 sm:py-3 text-[13px] sm:text-[14px] font-semibold text-white shadow-[0_1px_0_rgba(255,255,255,0.2)_inset,0_8px_24px_-8px_rgba(0,102,204,0.6)] hover:bg-[#0058b3] transition-all"
                   >
-                    Book a 20-minute technical call
-                    <Icon.ArrowRight size={16} sw={2} className="transition-transform group-hover:translate-x-0.5" />
+                    <span className="sm:hidden">Book a technical call</span>
+                    <span className="hidden sm:inline">Book a 20-minute technical call</span>
+                    <Icon.ArrowRight size={15} sw={2} className="transition-transform group-hover:translate-x-0.5" />
                   </a>
                   <a
                     href="#calculator"
-                    className="inline-flex items-center justify-center sm:justify-start gap-2 rounded-full border border-white/15 px-5 py-3 text-[13.5px] sm:text-[14px] font-semibold text-white/90 hover:bg-white/5 transition-colors"
+                    className="inline-flex items-center justify-center sm:justify-start gap-2 rounded-full border border-white/15 px-4 sm:px-5 py-2.5 sm:py-3 text-[13px] sm:text-[14px] font-semibold text-white/90 hover:bg-white/5 transition-colors"
                   >
                     See how we compare on cost
                     <Icon.ArrowDown size={14} sw={2} />
